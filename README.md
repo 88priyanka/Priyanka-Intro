@@ -23,5 +23,6 @@ I'm an aspiring Data Analyst passionate about working with data, discovering ins
 
 ### 📫 Connect with Me
 - GitHub: [My GitHub Profile](https://github.com/88priyanka)
+- [IT Helpdesk Ticket Analysis – View Project](https://github.com/YOUR-USERNAME/IT-Helpdesk-Ticket-Analysis)
 
 I'm continuously learning and improving my data analytics skills!
